@@ -1,0 +1,20 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:youhuiquan;MODE=MySQL;DB_CLOSE_DELAY=-1;DATABASE_TO_LOWER=TRUE
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    open-in-view: false
+  rabbitmq:
+    listener:
+      simple:
+        auto-startup: false
+  main:
+    allow-bean-definition-overriding: true
+
+app:
+  jwt:
+    secret: test-secret-test-secret-test-secret-test-secret-test
+    expiration-minutes: 120

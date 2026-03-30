@@ -1,0 +1,185 @@
+{
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {
+            "setup": {
+                "name": "setup",
+                "path": "::setup",
+                "id": "5c0f8025f7e0b6654089e5b00e950f1a",
+                "groups": {},
+                "checks": {
+                        "admin login 200": {
+                            "fails": 0,
+                            "name": "admin login 200",
+                            "path": "::setup::admin login 200",
+                            "id": "668bc9d1e25a65aa992f854781599842",
+                            "passes": 1
+                        },
+                        "create activity 200": {
+                            "name": "create activity 200",
+                            "path": "::setup::create activity 200",
+                            "id": "8f1a70fc71c38bcb34fef5e7566ab705",
+                            "passes": 1,
+                            "fails": 0
+                        },
+                        "publish activity 200": {
+                            "passes": 1,
+                            "fails": 0,
+                            "name": "publish activity 200",
+                            "path": "::setup::publish activity 200",
+                            "id": "d7a1d8edb588ae273a07eb96ce26067e"
+                        }
+                    }
+            },
+            "teardown": {
+                "name": "teardown",
+                "path": "::teardown",
+                "id": "a8a9942382e8ffe2e56ef29e664b8229",
+                "groups": {},
+                "checks": {
+                        "activity detail fetchable": {
+                            "id": "449e4d26ed9b55d2d8465958d1c15840",
+                            "passes": 1,
+                            "fails": 0,
+                            "name": "activity detail fetchable",
+                            "path": "::teardown::activity detail fetchable"
+                        }
+                    }
+            }
+        },
+        "checks": {
+            "seckill response status 200/400": {
+                "fails": 0,
+                "name": "seckill response status 200/400",
+                "path": "::seckill response status 200/400",
+                "id": "c12544e08986466c16a25a46cdb583a8",
+                "passes": 1000
+            }
+        }
+    },
+    "metrics": {
+        "http_reqs": {
+            "rate": 340.69937289543947,
+            "count": 2004
+        },
+        "http_req_blocked": {
+            "avg": 320.7352911397208,
+            "min": 0.000816,
+            "med": 0.081443,
+            "max": 2092.079543,
+            "p(90)": 1024.9410564,
+            "p(95)": 1032.15605835
+        },
+        "http_req_tls_handshaking": {
+            "p(95)": 0,
+            "avg": 0,
+            "min": 0,
+            "med": 0,
+            "max": 0,
+            "p(90)": 0
+        },
+        "http_req_sending": {
+            "avg": 0.791544662175648,
+            "min": 0.003595,
+            "med": 0.0310445,
+            "max": 10.617968,
+            "p(90)": 2.6698761,
+            "p(95)": 5.0649523
+        },
+        "data_sent": {
+            "count": 524840,
+            "rate": 89227.87368784554
+        },
+        "vus": {
+            "value": 560,
+            "min": 560,
+            "max": 1000
+        },
+        "checks": {
+            "fails": 0,
+            "passes": 1004,
+            "thresholds": {
+                "rate>0.90": false
+            },
+            "value": 1
+        },
+        "http_req_duration{expected_response:true}": {
+            "avg": 1644.2474266521947,
+            "min": 4.42772,
+            "med": 1576.4687955,
+            "max": 3899.018082,
+            "p(90)": 2997.7878030000006,
+            "p(95)": 3277.0140552999997
+        },
+        "vus_max": {
+            "value": 1000,
+            "min": 1000,
+            "max": 1000
+        },
+        "http_req_receiving": {
+            "p(90)": 0.9348784000000004,
+            "p(95)": 2.1195640999999963,
+            "avg": 0.6934328982035911,
+            "min": 0.018536,
+            "med": 0.172732,
+            "max": 75.977669
+        },
+        "seckill_success_count": {
+            "rate": 170.00966711349275,
+            "count": 1000
+        },
+        "iteration_duration": {
+            "max": 5386.05497,
+            "p(90)": 5240.967759,
+            "p(95)": 5293.759487,
+            "avg": 3948.955817387999,
+            "min": 987.317658,
+            "med": 4645.217363
+        },
+        "http_req_duration": {
+            "avg": 1644.2474266521947,
+            "min": 4.42772,
+            "med": 1576.4687955,
+            "max": 3899.018082,
+            "p(90)": 2997.7878030000006,
+            "p(95)": 3277.0140552999997
+        },
+        "data_received": {
+            "count": 1036974,
+            "rate": 176295.60454534704
+        },
+        "http_req_connecting": {
+            "avg": 320.61880522804415,
+            "min": 0,
+            "med": 0.024921,
+            "max": 2091.748495,
+            "p(90)": 1024.7274772,
+            "p(95)": 1032.07958975
+        },
+        "http_req_waiting": {
+            "p(90)": 2997.3142134000004,
+            "p(95)": 3276.0078495999996,
+            "avg": 1642.7624490918179,
+            "min": 4.161613,
+            "med": 1576.2743580000001,
+            "max": 3896.047895
+        },
+        "iterations": {
+            "count": 1000,
+            "rate": 170.00966711349275
+        },
+        "http_req_failed": {
+            "fails": 2004,
+            "passes": 0,
+            "thresholds": {
+                "rate<0.05": false
+            },
+            "value": 0
+        }
+    },
+    "setup_data": {
+        "activityId": 13
+    }
+}
